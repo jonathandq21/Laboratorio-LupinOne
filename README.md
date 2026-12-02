@@ -6,6 +6,9 @@
 
 Repositorio de práctica y documentación técnica correspondiente al laboratorio de ciberseguridad sobre la máquina virtual **Empire: LupinOne** (VulnHub), enfocado en reconocimiento, análisis de vulnerabilidades y escalamiento de privilegios en entornos controlados.
 
+## 🎥 Video de referencia
+- [Ver video en YouTube](https://www.youtube.com/watch?v=yUoqBj8-LJE)
+
 ## 👥 Integrantes
 - **Jonathan David Quintero Villamizar**
 - **Wendy Yolanny Jaimes Lugo**
